@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+:root{
+  --color-content-primary: #FFFFFF;
+  --color-content-secondary: #98959D;
+  --color-content-tertiary: #666666;
+  --color-content-brand: #9282FA;
+
+  --color-background-primary: #151515;
+  --color-background-secondary: #1E1E1E;
+  --color-background-tertiary: #23242C;
+  --color-background-brand: #9282FA;
+  --color-background-highlights: #BDB4FA;
+
+  --color-border-primary: #3E3C41;
+  --color-border-secondary: #86818C;
+  --color-border-brand: #9282FA;
+  --color-border-divisor: #353339;
+
+  --color-accent-blue: #027DF0;
+  --color-accent-blue-light: #16487A;
+  --color-accent-yellow: #F0DC02;
+  --color-accent-yellow-light: #756E1B;
+  --color-accent-orange: #F09102;
+  --color-accent-orange-light: #75501B;
+
+  --ff-it: "Inter Tight", sans-serif;
+  --title: 700 1.5rem/32px var(--ff-it);
+
+  --ff-i: "Inter", sans-serif;
+  --ph-md: 500 0.875rem/24px var(--ff-i);
+  --ph-sm: 500 0.75rem/16px var(--ff-i);
+  --lb-lg: 700 1rem/24px var(--ff-i);
+  --lb-md: 700 .875rem/24px var(--ff-i);
+  --lb-sm: 700 0.75rem/16px var(--ff-i);
+  --link: 500 0.75rem/16px var(--ff-i);
+}
