@@ -32,7 +32,7 @@ header{
           padding: .75rem 22px;
           #date{
             all: unset;
-            font: var(--ph-sm);
+            font: 500 1rem/24px var(--ff-i);
             color: var(--color-content-secondary);
             height: 100%;
             line-height: 1;
