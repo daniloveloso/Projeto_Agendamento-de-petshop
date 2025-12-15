@@ -9,4 +9,36 @@ header{
     background-color: #2E2C30;
     border-radius: 0 0 .75rem 0;
   }
+
+  & >#schedule{
+    margin-inline: auto;
+    width: 54.4375rem;
+
+    & >#ti-calendar{
+      display: flex;
+      gap: .75rem;
+      padding-top: 5rem;
+      padding-inline: 5rem;
+
+      .calendar{
+        align-content: center;
+        margin-left: auto;
+        
+        .container{
+          display: flex;
+          gap: .5rem;
+          border: .06rem solid var(--color-content-secondary);
+          border-radius: .5rem;
+          padding: .75rem 22px;
+          #date{
+            all: unset;
+            font: var(--ph-sm);
+            color: var(--color-content-secondary);
+            height: 100%;
+            line-height: 1;
+          }
+        }
+      }
+    }
+  }
 }

@@ -50,3 +50,13 @@ h1{
   font: var(--h1-fg);
   color: var(--color-content-brand);
 }
+
+h2{
+  font: var(--title);
+  color: var(--color-content-primary);
+}
+
+p {
+  font: var(--ph-md);
+  color: var(--color-content-secondary);
+}
