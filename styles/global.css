@@ -37,4 +37,16 @@
   --lb-md: 700 .875rem/24px var(--ff-i);
   --lb-sm: 700 0.75rem/16px var(--ff-i);
   --link: 500 0.75rem/16px var(--ff-i);
+
+  --ff-fg: "Familjen Grotesk", sans-serif;
+  --h1-fg: 700 1rem/24px var(--ff-fg);
+}
+
+html{
+  background-color: var(--color-background-primary);
+}
+
+h1{
+  font: var(--h1-fg);
+  color: var(--color-content-brand);
 }

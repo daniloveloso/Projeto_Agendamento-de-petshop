@@ -1,0 +1,12 @@
+header{
+  & >#title{
+    display: flex;
+    width: fit-content;
+    padding-block: .75rem;
+    padding-inline: 1.25rem;
+    gap: .25rem;
+
+    background-color: #2E2C30;
+    border-radius: 0 0 .75rem 0;
+  }
+}
