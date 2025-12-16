@@ -56,6 +56,16 @@ h2{
   color: var(--color-content-primary);
 }
 
+h3{
+  font: var(--lb-lg);
+  color: var(--color-content-primary);
+}
+
+h4{
+  font: var(--lb-lg);
+  color: var(--color-content-secondary);
+}
+
 p {
   font: var(--ph-md);
   color: var(--color-content-secondary);

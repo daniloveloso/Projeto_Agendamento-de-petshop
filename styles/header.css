@@ -13,12 +13,13 @@ header{
   & >#schedule{
     margin-inline: auto;
     width: 54.4375rem;
-
+    
     & >#ti-calendar{
       display: flex;
       gap: .75rem;
-      padding-top: 5rem;
       padding-inline: 5rem;
+      padding-top: 5rem;
+      padding-bottom: 2rem;
 
       .calendar{
         align-content: center;
@@ -37,6 +38,31 @@ header{
             height: 100%;
             line-height: 1;
           }
+        }
+      }
+    }
+    .period{
+      gap: .75rem;
+      .content-period{
+        border-radius: 10px;
+        background-color: #23242C;
+        margin-inline: 5rem;
+        
+        .title-content{
+          padding-inline: 1.25rem;
+          padding-block: .75rem;
+          display: flex;
+          border-bottom: .04rem solid #2E2C30 ;
+          .title-period{
+            display: flex;
+            gap: .75rem;
+          }
+          .hour{
+            margin-left: auto;
+          }
+        }
+        .scheduling{
+          padding: 1.25rem;
         }
       }
     }
