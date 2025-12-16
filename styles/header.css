@@ -47,6 +47,7 @@ header{
         border-radius: 10px;
         background-color: #23242C;
         margin-inline: 5rem;
+        margin-bottom: .75rem;
         
         .title-content{
           padding-inline: 1.25rem;
@@ -62,7 +63,25 @@ header{
           }
         }
         .scheduling{
+          display: flex;
           padding: 1.25rem;
+          
+          h5:nth-child(1) {
+            padding-right: 28px;
+          }
+          .info{
+            max-width: 240px;
+            display: flex;
+            h5:nth-child(1) {
+              padding-right: 4px;
+            }
+          }
+
+
+          h6{
+            width: 219.5px;
+            max-width: 219.5px;
+          }
         }
       }
     }
