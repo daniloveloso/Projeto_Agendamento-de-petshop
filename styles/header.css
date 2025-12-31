@@ -86,4 +86,27 @@ header{
       }
     }
   }
+
+  & > #novoAgendamento{
+    display: flex;
+    margin-top: auto;
+
+    button {
+      position: absolute;
+      bottom: 33px;
+      right: 30px;
+
+      padding-inline: 1.5rem;
+      padding-block: .75rem;
+
+      font: var(--lb-lg);
+      color: #050505;
+
+      background-color: var(--color-content-brand);
+
+      border: none;
+      border-radius: .5rem;
+
+    }
+  }
 }
