@@ -6,14 +6,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mundo Pet</title>
-  <link rel="stylesheet" href="styles/index.css">
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
 </head>
 <body>
   <header>
     <div id="title">
-      <img src="assets/Dog-Duotone--Streamline-Phosphor.svg" alt="">
+      <img src="src/assets/Dog-Duotone--Streamline-Phosphor.svg" alt="">
       <h1>MUNDO PET</h1>
     </div>
     <div id="schedule">
@@ -24,7 +23,7 @@
         </div>
         <div class="calendar">
           <div class="container">
-            <img src="assets/icons/Calendar-Minimalistic--Streamline-Solar.svg" alt="">
+            <img src="src/assets/icons/Calendar-Minimalistic--Streamline-Solar.svg" alt="">
             <input type="date" id="date" name="date" required="">
           </div>
         </div>
@@ -33,7 +32,7 @@
         <div id="mornig" class="content-period">
           <div class="title-content">
             <div class="title-period">
-              <img src="assets/icons/Sun-Fog--Streamline-Solar.svg" alt="">
+              <img src="src/assets/icons/Sun-Fog--Streamline-Solar.svg" alt="">
               <h3>Manhã</h3>
             </div>
             <div class="hour">
@@ -53,7 +52,7 @@
         <div id="afternoon" class="content-period">
           <div class="title-content">
             <div class="title-period">
-              <img src="assets/icons/Cloud-Sun-4--Streamline-Solar.svg" alt="">
+              <img src="src/assets/icons/Cloud-Sun-4--Streamline-Solar.svg" alt="">
               <h3>Tarde</h3>
             </div>
             <div class="hour">
@@ -91,7 +90,7 @@
         <div id="nigth" class="content-period">
           <div class="title-content">
             <div class="title-period">
-              <img src="assets/icons/Moon-Stars--Streamline-Solar.svg" alt="">
+              <img src="src/assets/icons/Moon-Stars--Streamline-Solar.svg" alt="">
               <h3>Noite</h3>
             </div>
             <div class="hour">
@@ -127,21 +126,21 @@
           <div class="info">
             <label for="tutorName"> Nome do Tutor</label>
             <div class="in">
-              <img src="assets/icons/User--Streamline-Solar.svg" alt="">
+              <img src="src/assets/icons/User--Streamline-Solar.svg" alt="">
               <input id="tutorName" name="tutorName" type="text" placeholder="Helena Sousa">
             </div>
           </div>
           <div class="info">
             <label for="petname"> Nome do Tutor</label>
             <div class="in">
-              <img src="assets/icons/pet-paw--paw-foot-animals-pets-footprint-track-hotel.svg" alt="">
+              <img src="src/assets/icons/pet-paw--paw-foot-animals-pets-footprint-track-hotel.svg" alt="">
               <input id="petname" name="petname" type="text" placeholder="Cheddar">
             </div>
           </div>
           <div class="info">
             <label for="phone"> Nome do Tutor</label>
             <div class="in">
-              <img src="assets/icons/Phone--Streamline-Solar.svg" alt="">
+              <img src="src/assets/icons/Phone--Streamline-Solar.svg" alt="">
               <input id="phone" name="phone" type="text" placeholder="(00) 0 0000-0000">
             </div>
           </div>
@@ -153,27 +152,27 @@
           </div>
           <div class="info-date-hour">
             <div class="info-d">
-              <label for="date"> Data</label>
+              <label for="date-schedule"> Data</label>
               <div class="in">
-                <img src="assets/icons/Calendar-Minimalistic--Streamline-Solar.svg" alt="">
-                <input id="date" name="date" type="date">
+                <img src="src/assets/icons/Calendar-Minimalistic--Streamline-Solar.svg" alt="">
+                <input id="date-schedule" name="date-schedule" type="date">
               </div>
             </div>
             <div class="info-d">
-              <label for="hour"> Hora</label>
+              <label for="hour-schedule"> Hora</label>
               <div class="in">
-                <img src="assets/icons/Calendar-Minimalistic--Streamline-Solar.svg" alt="">
-                <input id="hour" name="hour" type="time">
+                <img src="src/assets/icons/Calendar-Minimalistic--Streamline-Solar.svg" alt="">
+                <input id="hour-schedule" name="hour-schedule" type="time">
               </div>
             </div>
           </div>
         </fieldset>
+        <div id="agendar">
+        <button type="submit"> Agendar </button>
+        </div>
+      </div>
       </form>
 
-      <div id="agendar">
-      <button type="submit"> Agendar </button>
-      </div>
-    </div>
 
     <script src="script.js"></script>
 

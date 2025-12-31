@@ -219,7 +219,6 @@ header{
 
     #agendar {
       display: flex;
-      padding-inline: 2.5rem;
       padding-top: 1.85rem;
 
       button {
