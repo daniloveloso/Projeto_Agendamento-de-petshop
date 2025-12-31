@@ -113,6 +113,68 @@
     <div id="novoAgendamento">
       <button> Novo Agendamento </button>
     </div>
+
+    <div id="transparency"></div>
+
+    <div id="modal">
+      <div class="title-schedule">
+        <h2>Agende um atendiemento</h2>
+        <p>Preencha os dados do cliente para realizar o agendamento:</p>
+      </div>
+
+      <form method="post" enctype="multipart/form-data">
+        <fieldset>
+          <div class="info">
+            <label for="tutorName"> Nome do Tutor</label>
+            <div class="in">
+              <img src="assets/icons/User--Streamline-Solar.svg" alt="">
+              <input id="tutorName" name="tutorName" type="text" placeholder="Helena Sousa">
+            </div>
+          </div>
+          <div class="info">
+            <label for="petname"> Nome do Tutor</label>
+            <div class="in">
+              <img src="assets/icons/pet-paw--paw-foot-animals-pets-footprint-track-hotel.svg" alt="">
+              <input id="petname" name="petname" type="text" placeholder="Cheddar">
+            </div>
+          </div>
+          <div class="info">
+            <label for="phone"> Nome do Tutor</label>
+            <div class="in">
+              <img src="assets/icons/Phone--Streamline-Solar.svg" alt="">
+              <input id="phone" name="phone" type="text" placeholder="(00) 0 0000-0000">
+            </div>
+          </div>
+          <div class="info">
+            <label for="description"> Descrição do serviço</label>
+            <div class="in">
+              <input id="description" name="description" type="text" placeholder="Banho e tosa">
+            </div>
+          </div>
+          <div class="info-date-hour">
+            <div class="info-d">
+              <label for="date"> Data</label>
+              <div class="in">
+                <img src="assets/icons/Calendar-Minimalistic--Streamline-Solar.svg" alt="">
+                <input id="date" name="date" type="date">
+              </div>
+            </div>
+            <div class="info-d">
+              <label for="hour"> Hora</label>
+              <div class="in">
+                <img src="assets/icons/Calendar-Minimalistic--Streamline-Solar.svg" alt="">
+                <input id="hour" name="hour" type="time">
+              </div>
+            </div>
+          </div>
+        </fieldset>
+      </form>
+
+      <div id="agendar">
+      <button> Agendar </button>
+      </div>
+    </div>
+
   </header>
   
 </body>

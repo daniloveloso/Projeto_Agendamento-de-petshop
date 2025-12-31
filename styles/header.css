@@ -109,4 +109,131 @@ header{
 
     }
   }
+
+  & > #transparency{
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+  }
+
+  & > #modal{
+    display: none;
+    position: fixed;
+    top: 40%;
+    left: 50%;
+
+    width: 477px;
+    height: 770px;
+
+    transform: translate(-50%, -50%);
+    z-index: 11;
+
+    background-color: var(--color-background-tertiary);
+    border-radius: .75rem;
+
+    .title-schedule {
+      padding-top: 2.5rem;
+      padding-inline: 2.5rem;
+      padding-bottom: 1.75rem;
+    }
+
+    & > form {
+      padding-inline: 2.5rem;
+      fieldset {
+        border: none;
+
+        .info {
+          padding-bottom: 1rem;
+          label{
+            font: var(--lb-md);
+            color: var(--color-content-primary);
+          }
+  
+          .in {
+            display: flex;
+            border: 1px solid var(--color-border-primary);
+            border-radius: .5rem;
+            padding-inline: .75rem;
+            padding-block: 1rem;
+
+            img {
+              padding-right: .25rem;
+            }
+  
+            input{
+              width: 100%;
+              font: 300 1rem/24px var(--ff-i);;
+              color: var(--color-content-secondary);
+              background-color: var(--color-background-tertiary);
+              border: none;
+              outline: none;
+            }
+            #description{
+              height: 83px;
+            }
+          }
+        }
+        .info-date-hour{
+          display: flex;
+          gap: 1rem;
+
+          .info-d{
+            width: 50%;
+            
+
+            label{
+            font: var(--lb-md);
+            color: var(--color-content-primary);
+            }
+
+            .in {
+              display: flex;
+              border: 1px solid var(--color-border-primary);
+              border-radius: .5rem;
+              padding-inline: .75rem;
+              padding-block: 1rem;
+
+              img {
+              padding-right: .25rem;
+              }
+              input{
+              width: 100%;
+              font: 300 1rem/24px var(--ff-i);;
+              color: var(--color-content-secondary);
+              background-color: var(--color-background-tertiary);
+              border: none;
+              outline: none;
+            }
+            }
+          }
+        }
+      }
+    }
+
+    #agendar {
+      display: flex;
+      padding-inline: 2.5rem;
+      padding-top: 1.85rem;
+
+      button {
+        margin-left: auto;
+
+        font: var(--lb-lg);
+        color: #050505;
+
+        padding-inline: 1.5rem;
+        padding-block: .75rem;
+
+        background-color: var(--color-content-brand);
+
+        border: none;
+        border-radius: .5rem;
+      }
+    }
+  }
 }
