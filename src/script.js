@@ -1,5 +1,7 @@
 import dayjs from "dayjs"
 
+import { scheduleNew } from "./services/schedule-new.js"
+
 const novo = document.getElementById("novoAgendamento")
 
 const transparency = document.getElementById("transparency")
@@ -26,13 +28,26 @@ form.onsubmit = async (event) => {
     if(data.value === "" || hora.value === ""){
       return alert("os campos de data e hora não podem estar vazias")
     }
-    console.log("data:", data.value, "hora:", hora.value)
-    const when = dayjs(`${data.value}T${hora.value}`)
-    console.log(when)
+    const dataHora = dayjs(`${data.value}T${hora.value}`)
+    const id = new Date().getTime()
 
-    // console.log(nomeTutor.value, nomePet.value, telefone.value, descricao.value, data.value, hora.value)
-    // transparency.classList.add("disable")
-    // modal.classList.add("disable")
+    await scheduleNew({
+      id,
+      nomeTutor: nomeTutor.value,
+      nomePet: nomePet.value,
+      telefone: telefone.value,
+      descricao: descricao.value,
+      dataHora
+    })
+
+    nomeTutor.value = "";
+    nomePet.value = "";
+    telefone.value = "";
+    descricao.value = "";
+    data.value = "";
+    hora.value = "";
+    transparency.classList.add("disable")
+    modal.classList.add("disable")
 
     
   } catch (error) {
