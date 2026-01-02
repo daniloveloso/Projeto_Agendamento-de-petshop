@@ -1,3 +1,5 @@
+import dayjs from "dayjs"
+
 const novo = document.getElementById("novoAgendamento")
 
 const transparency = document.getElementById("transparency")
@@ -20,9 +22,22 @@ novo.addEventListener("click", () =>{
 form.onsubmit = async (event) => {
   event.preventDefault()
 
-  console.log(nomeTutor.value, nomePet.value, telefone.value, descricao.value, data.value, hora.value)
+  try {
+    if(data.value === "" || hora.value === ""){
+      return alert("os campos de data e hora não podem estar vazias")
+    }
+    console.log("data:", data.value, "hora:", hora.value)
+    const when = dayjs(`${data.value}T${hora.value}`)
+    console.log(when)
 
+    // console.log(nomeTutor.value, nomePet.value, telefone.value, descricao.value, data.value, hora.value)
+    // transparency.classList.add("disable")
+    // modal.classList.add("disable")
 
-  transparency.classList.add("disable")
-  modal.classList.add("disable")
+    
+  } catch (error) {
+    alert("Não foi possivel realizar o agendamento")
+    console.log(error)
+  }
+  
 }

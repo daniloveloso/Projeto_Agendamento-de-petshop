@@ -8,3 +8,5 @@ import "./libs/dayjs.js"
 import "./styles/global.css"
 import "./styles/header.css"
 
+// JS
+import "./script.js"
