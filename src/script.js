@@ -1,6 +1,8 @@
 import dayjs from "dayjs"
 
 import { scheduleNew } from "./services/schedule-new.js"
+import { scheduleFetchByDay } from "./services/schedule-fetch-by-day.js"
+import { scheduleShow } from "./modules/show-schedules.js"
 
 const novo = document.getElementById("novoAgendamento")
 
@@ -15,6 +17,27 @@ const telefone = document.getElementById("phone")
 const descricao = document.getElementById("description")
 const data = document.getElementById("date-schedule")
 const hora = document.getElementById("hour-schedule")
+
+const dataAtual = document.getElementById("date")
+
+
+dataAtual.addEventListener("change", async () => {
+  const dateSelected = dataAtual.value
+  
+  if(!dateSelected) return
+  try {
+    const dailySchedules = await scheduleFetchByDay({ date:dateSelected })
+    scheduleShow({ dailySchedules })
+  } catch (error) {
+    console.log(error)
+    alert("Não foi possivel exibir os agendamentos")
+  }
+})
+
+dataAtual.value = dayjs().format("YYYY-MM-DD")
+dataAtual.dispatchEvent(new Event("change"))
+
+
 
 novo.addEventListener("click", () =>{
   transparency.classList.remove("disable")
