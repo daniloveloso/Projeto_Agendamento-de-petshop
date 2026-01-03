@@ -33,9 +33,10 @@ export function scheduleShow ({ dailySchedules }) {
       item.append(namePet, nameResp)
       scheduling.append(hour, item, desc, remove)
 
+
       if(hourValue <= 12){
         periodMornig.appendChild(scheduling)
-      } else if (hourValue > 12 && hour <= 18) {
+      } else if (hourValue > 12 && hourValue <= 18) {
         periodAfternoon.appendChild(scheduling)
       } else {
         periodnigth.appendChild(scheduling)

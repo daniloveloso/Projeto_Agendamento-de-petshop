@@ -72,6 +72,8 @@ form.onsubmit = async (event) => {
     transparency.classList.add("disable")
     modal.classList.add("disable")
 
+    dataAtual.dispatchEvent(new Event("change"))
+
     
   } catch (error) {
     alert("Não foi possivel realizar o agendamento")
