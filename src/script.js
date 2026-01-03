@@ -3,6 +3,7 @@ import dayjs from "dayjs"
 import { scheduleNew } from "./services/schedule-new.js"
 import { scheduleFetchByDay } from "./services/schedule-fetch-by-day.js"
 import { scheduleShow } from "./modules/show-schedules.js"
+import { scheduleDelete } from "./modules/schedules-delete.js"
 
 const novo = document.getElementById("novoAgendamento")
 
@@ -28,6 +29,7 @@ dataAtual.addEventListener("change", async () => {
   try {
     const dailySchedules = await scheduleFetchByDay({ date:dateSelected })
     scheduleShow({ dailySchedules })
+
   } catch (error) {
     console.log(error)
     alert("Não foi possivel exibir os agendamentos")
@@ -55,7 +57,7 @@ form.onsubmit = async (event) => {
     const id = new Date().getTime()
 
     await scheduleNew({
-      id,
+      id: id.toString(),
       nomeTutor: nomeTutor.value,
       nomePet: nomePet.value,
       telefone: telefone.value,
@@ -81,3 +83,19 @@ form.onsubmit = async (event) => {
   }
   
 }
+
+document.addEventListener("click", async (event) => {
+  const removeButton = event.target
+
+  if (!removeButton.matches("span")) return
+  if (removeButton.textContent !== "Remover agendamento") return
+
+  const scheduling = removeButton.closest(".scheduling")
+  if (!scheduling) return
+
+  const id = scheduling.dataset.id
+
+  await scheduleDelete({ id })
+
+  dataAtual.dispatchEvent(new Event("change"))
+})
